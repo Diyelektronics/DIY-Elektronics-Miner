@@ -1,5 +1,9 @@
 # DIY Elektronics Miner
 
+
+<img width="1280" height="720" alt="2026-12-07_09-19-23" src="https://github.com/user-attachments/assets/8274c09e-be89-44bf-af71-dc03cf1e56dd" />
+
+
 **Version 1.0.0 — Initial Release**
 
 A customized, lightweight SHA-256 cryptocurrency mining firmware for ESP32 devices, developed by DIY Elektronics and based on NerdMiner-Modded.
