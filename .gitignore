@@ -1,0 +1,57 @@
+# DIY Elektronics Miner V1.0.0
+
+# PlatformIO build files
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code files
+.vscode/
+*.code-workspace
+
+# Private credentials
+.env
+.env.*
+secrets.h
+credentials.h
+private_config.h
+
+# Temporary files and backups
+*.tmp
+*.bak
+*.old
+*.log
+*~
+backup/
+backups/
+
+# Compiled firmware
+*.elf
+*.map
+*.o
+*.bin
+*.bin_rep
+/firmware/
+/bin/
+
+# Excluded resources
+/SLS/
+/lib/hansolov2/
+/lib/rm67162/
+/noto_sub.ttf
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Unnecessary demonstration files and legacy assets
+/3d_files/
+/images/
+/lib/TFT_eSPI/examples/
+/lib/TFT_eSPI/Tools/
+/lib/TFT_eSPI/docs/
+/lib/TFT_eSPI/.github/
+
+# Saved VS Code searches
+*.code-search

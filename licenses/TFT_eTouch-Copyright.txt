@@ -1,0 +1,10 @@
+﻿//
+//  TFT_eTouchBase.cpp
+//
+//  (C) Copyright Achill Hasler 2019.
+//
+//  Distributed under the Boost Software License, Version 1.0.
+//  See accompanying file at https://www.boost.org/LICENSE_1_0.txt
+//
+//  See TFT_eTouch/docs/html/index.html for documentation.
+//
