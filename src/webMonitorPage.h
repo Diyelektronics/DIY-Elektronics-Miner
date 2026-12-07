@@ -84,7 +84,7 @@ body.stale .card{opacity:.5;transition:opacity .3s}
 <div class="grid">
   <div class="card"><div class="lbl" data-i="s32">32-bit shares</div><div class="val ok" id="s32">&ndash;</div><div class="sub"><span class="ok" data-i="accepted">accepted</span> &middot; <span class="bad" id="s32r">&ndash;</span></div></div>
   <div class="card"><div class="lbl" data-i="best">Best difficulty</div><div class="val" id="bd">&ndash;</div><div class="sub" data-i="alltime">all time</div></div>
-  <div class="card"><div class="lbl" data-i="blocks">Blocks found</div><div class="val" id="blk">&ndash;</div><div class="sub">&#127920; <span data-i="oneday">maybe one day</span></div></div>
+  
   <div class="card"><div class="lbl" data-i="pshares">Pool shares (low diff)</div><div class="val" id="acc">&ndash;</div><div class="sub"><span data-i="accepted">accepted</span> &middot; <span id="rej">&ndash;</span></div></div>
   <div class="card"><div class="lbl" data-i="mtime">Mining time</div><div class="val" id="mt">&ndash;</div><div class="sub"><span data-i="templates">templates</span>: <span id="tpl">&ndash;</span></div></div>
 </div>
