@@ -45,7 +45,7 @@ Users are responsible for selecting a compatible mining pool and providing a val
 
 ## Firmware Installation
 
-Precompiled firmware and installation instructions will be provided with the release.
+Precompiled firmware (not available at this time, 12/7/2026) and installation instructions will be provided with the release.
 
 Advanced users can compile the source code using Visual Studio Code and PlatformIO.
 
